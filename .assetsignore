@@ -1,0 +1,5 @@
+.git
+.agents
+.assetsignore
+wrangler.jsonc
+skills-lock.json
