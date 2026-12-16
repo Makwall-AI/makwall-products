@@ -14,8 +14,10 @@
 <meta property="og:image" content="https://makwall.com/assets/favicon.png">
 <meta name="twitter:card" content="summary">
 
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +29,12 @@
   "@type": "ProfessionalService",
   "name": "Makwall AI",
   "url": "https://makwall.com",
-  "logo": "https://makwall.com/assets/logo.png",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://makwall.com/assets/favicon.png",
+    "width": 192,
+    "height": 192
+  },
   "email": "mohan@makwall.com",
   "telephone": "+91-8179823846",
   "legalName": "Badukunda Mohan Kumar",
@@ -53,7 +60,7 @@
   <div class="wrap nav-inner">
     <a href="/" class="logo" aria-label="Makwall AI home">
       <span class="logo-mark" aria-hidden="true">
-        <img src="assets/logo.png" alt="">
+        <img src="assets/logo-dark.png" alt="">
       </span>
       Makwall AI
     </a>
@@ -331,7 +338,7 @@
       <div>
         <a href="/" class="logo">
           <span class="logo-mark" aria-hidden="true">
-            <img src="assets/logo.png" alt="">
+            <img src="assets/logo-dark.png" alt="">
           </span>
           Makwall AI
         </a>

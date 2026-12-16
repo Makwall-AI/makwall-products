@@ -56,7 +56,7 @@
   .nav { position: sticky; top: 0; z-index: 20; background: rgba(15,18,38,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid rgba(46,52,96,.6); }
   .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
   .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--white); font-weight: 800; font-size: 20px; letter-spacing: -.02em; }
-  .logo-mark { width: 36px; height: 36px; border-radius: 9px; background: var(--white); padding: 4px; display: grid; place-items: center; flex: none; }
+  .logo-mark { width: 34px; height: 34px; display: grid; place-items: center; flex: none; }
   .logo-mark img { width: 100%; height: 100%; object-fit: contain; }
   .nav-links { display: flex; align-items: center; gap: 32px; }
   .nav-links a { color: var(--slate); text-decoration: none; font-weight: 500; font-size: 15px; }
