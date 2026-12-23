@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Pricing | Makwall AI</title>
-<meta name="description" content="Pricing for Makwall AI: AI agents, websites, Gym CRM, WhatsApp automation and email automation. One setup fee plus monthly support.">
-<meta name="theme-color" content="#0F1226">
+<meta name="description" content="Custom pricing for Makwall AI’s AI Voice Agents and Direct Meta WhatsApp API Automation in English, Telugu and Hindi. Clear quote after a free demo call.">
+<meta name="theme-color" content="#F7F7FA">
 <link rel="canonical" href="https://makwall.com/pricing.html">
 <link rel="icon" href="/favicon.ico?v=4" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png?v=4">
@@ -14,151 +14,93 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<style>
-  .p-hero { color: var(--white); padding: clamp(56px, 8vw, 96px) 0 clamp(48px, 6vw, 72px); }
-  .p-hero h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: -.04em; font-weight: 900; max-width: 14ch; text-wrap: balance; }
-  .p-hero p { margin-top: 20px; font-size: 19px; color: #C9CCE0; max-width: 34em; }
-
-  .p-body { background: var(--mist); padding: clamp(40px, 6vw, 72px) 0 clamp(72px, 10vw, 120px); }
-
-  .tabs { display: flex; gap: 8px; overflow-x: auto; padding: 6px; background: var(--white); border-radius: 999px; box-shadow: 0 1px 0 #DDE0EC; scrollbar-width: none; }
-  .tabs::-webkit-scrollbar { display: none; }
-  .tab {
-    font: 600 15px/1 var(--font); color: var(--slate-dark);
-    background: transparent; border: 0; cursor: pointer;
-    padding: 13px 20px; border-radius: 999px; white-space: nowrap;
-  }
-  .tab:hover { color: var(--ink); }
-  .tab[aria-selected="true"] { background: var(--night); color: var(--white); }
-
-  .billing { margin-top: 28px; display: inline-flex; gap: 4px; padding: 4px; background: #E0E3EE; border-radius: 12px; flex-wrap: wrap; }
-  .billing button { font: 600 14px/1 var(--font); color: var(--slate-dark); background: transparent; border: 0; cursor: pointer; padding: 11px 16px; border-radius: 9px; }
-  .billing button[aria-pressed="true"] { background: var(--white); color: var(--ink); box-shadow: 0 1px 2px rgba(20,22,43,.12); }
-
-  .panel { margin-top: 28px; }
-  .notice { background: var(--white); border-radius: 18px; padding: 22px 24px; margin-bottom: 20px; box-shadow: 0 1px 0 #DDE0EC; }
-  .notice h3 { font-size: 17px; font-weight: 800; }
-  .notice p { margin-top: 6px; color: var(--slate-dark); font-size: 15.5px; }
-
-  .plans { display: grid; gap: 20px; grid-template-columns: repeat(var(--cols, 3), 1fr); }
-  .plan { background: var(--white); border-radius: 24px; padding: 30px; display: flex; flex-direction: column; box-shadow: 0 1px 0 #DDE0EC; position: relative; }
-  .plan.featured { background: var(--night); color: var(--white); box-shadow: none; }
-  .plan-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-  .plan h3 { font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
-  .badge { font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: var(--marigold); color: var(--night); white-space: nowrap; }
-  .plan-desc { margin-top: 10px; color: var(--slate-dark); font-size: 15.5px; }
-  .plan.featured .plan-desc { color: #C9CCE0; }
-  .price { margin-top: 24px; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
-  .price-value { font-size: 44px; font-weight: 900; letter-spacing: -.03em; line-height: 1; }
-  .suffix { color: var(--slate-dark); font-size: 16px; }
-  .plan.featured .suffix { color: var(--slate); }
-  .save { font-size: 13px; font-weight: 700; color: #1E7A4C; background: #DDF5E8; padding: 4px 9px; border-radius: 999px; margin-left: 4px; }
-  .plan.featured .save { color: var(--green); background: rgba(76,208,138,.12); }
-  .billed { margin-top: 8px; color: var(--slate-dark); font-size: 14.5px; min-height: 1.5em; }
-  .plan.featured .billed { color: var(--slate); }
-  .best { margin-top: 20px; padding-top: 20px; border-top: 1px solid #E3E5EE; font-size: 15px; }
-  .plan.featured .best { border-color: var(--line); }
-  .best b { display: block; margin-bottom: 4px; }
-  .feats { list-style: none; margin: 20px 0 28px; padding: 20px 0 0; border-top: 1px solid #E3E5EE; display: flex; flex-direction: column; gap: 10px; flex: 1; font-size: 15px; }
-  .plan.featured .feats { border-color: var(--line); }
-  .feats li { display: flex; gap: 10px; align-items: flex-start; }
-  .feats svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: #1E9E5E; }
-  .plan.featured .feats svg { color: var(--green); }
-  .feats .head { font-weight: 700; }
-  .plan .btn { justify-content: center; }
-  .plan:not(.featured) .btn-primary { background: var(--night); color: var(--white); }
-  .plan:not(.featured) .btn-primary:hover { background: var(--night-3); }
-
-  .info { background: var(--white); border-radius: 24px; padding: clamp(28px, 4vw, 48px); box-shadow: 0 1px 0 #DDE0EC; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 4vw, 56px); }
-  .info h3 { font-size: clamp(26px, 3vw, 34px); font-weight: 900; letter-spacing: -.03em; line-height: 1.1; }
-  .info-status { display: inline-block; margin-bottom: 14px; font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 999px; background: #FFF1D2; color: #8A5A00; }
-  .info p.desc { margin-top: 14px; color: var(--slate-dark); }
-  .info .price { margin-top: 22px; }
-  .info .label { font-size: 14px; color: var(--slate-dark); margin-top: 6px; }
-  .info .actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-  .info .actions .btn-primary { background: var(--night); color: var(--white); }
-  .info .feats { margin: 0; padding: 0; border: 0; }
-  .info .notes { margin-top: 22px; padding: 18px; background: var(--mist); border-radius: 14px; font-size: 14.5px; color: var(--slate-dark); display: flex; flex-direction: column; gap: 8px; }
-  .text-link { color: var(--ink); font-weight: 600; font-size: 15px; }
-
-  .p-foot { margin-top: 40px; color: var(--slate-dark); font-size: 15.5px; }
-
-  .swap { transition: opacity .2s ease; }
-  .swap.out { opacity: 0; }
-
-  @media (max-width: 900px) {
-    .plans { grid-template-columns: 1fr; }
-    .info { grid-template-columns: 1fr; }
-  }
-  @media (prefers-reduced-motion: reduce) { .swap { transition: none; } }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Geist+Mono:wght@500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=12">
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap nav-inner">
+<div class="nav-wrap">
+  <nav class="nav-pill" aria-label="Primary">
     <a href="/" class="logo" aria-label="Makwall AI home">
       <span class="logo-mark" aria-hidden="true">
-        <img src="assets/logo-dark.png?v=3" alt="">
+        <img src="assets/logo-voice.svg?v=1" alt="" width="30" height="30">
       </span>
       Makwall AI
     </a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="/#agents">AI agents</a>
-      <a href="/#how">How it works</a>
-      <a href="pricing.html" aria-current="page" style="color:var(--white)">Pricing</a>
-      <a class="btn btn-primary" href="https://wa.me/918179823846?text=Hi%20Mohan%2C%20I%20saw%20Makwall%20AI%20and%20want%20to%20know%20more." target="_blank" rel="noopener">Talk on WhatsApp</a>
-    </nav>
-  </div>
-</header>
+    <ul class="nav-links">
+      <li><a href="/#agents">Solutions</a></li>
+      <li><a href="/#how">How it works</a></li>
+      <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="https://wa.me/918179823846?text=Hi%20Mohan%2C%20I%20want%20a%20quote%20for%20AI%20Voice%20Agents%20and%20WhatsApp%20Automation." target="_blank" rel="noopener">Book demo</a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-drawer" id="navToggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+</div>
+
+<div class="nav-drawer" id="nav-drawer" aria-label="Mobile menu">
+  <a href="/#agents">Solutions</a>
+  <a href="/#how">How it works</a>
+  <a href="pricing.html">Pricing</a>
+  <a href="contact.html">Contact</a>
+</div>
 
 <main>
-  <section class="p-hero">
+  <section class="page-hero">
     <div class="wrap">
-      <h1>Clear prices. No long lock-in.</h1>
-      <p>One setup fee to build it, then a small monthly fee to run and support it. Not sure what you need? Ask us on WhatsApp first.</p>
+      <h1>Simple, custom pricing.</h1>
+      <p>Every business has different call volumes and WhatsApp workflows. After a free 20-minute demo call, we give you a clear, fixed quote — no long lock-in.</p>
     </div>
   </section>
 
-  <section class="p-body">
+  <section class="page-body">
     <div class="wrap">
       <div class="tabs" role="tablist" aria-label="Choose a service" id="tabs"></div>
-      <div id="billingWrap"></div>
       <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
-      <p class="p-foot">All prices in Indian rupees and exclusive of 18% GST. Need something that isn't listed? <a class="text-link" href="https://wa.me/918179823846?text=Hi%20Mohan%2C%20I%20need%20a%20custom%20solution%20for%20my%20business." target="_blank" rel="noopener">Tell us what you need</a>.</p>
+      <p class="p-foot">All quotes are in Indian rupees and exclusive of 18% GST. Not sure which setup fits? <a class="text-link" href="https://wa.me/918179823846?text=Hi%20Mohan%2C%20I%20want%20a%20quote%20for%20AI%20Voice%20Agents%20and%20WhatsApp%20Automation." target="_blank" rel="noopener">Ask us on WhatsApp</a>.</p>
     </div>
   </section>
 </main>
 
-<footer class="footer">
+<footer class="foot-stmt">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot-stmt__hero">
       <div>
-        <a href="/" class="logo">
-          <span class="logo-mark" aria-hidden="true">
-            <img src="assets/logo-dark.png?v=3" alt="">
-          </span>
-          Makwall AI
-        </a>
-        <p class="footer-tag">AI automation agency. MSME registered micro-enterprise.</p>
+        <p class="foot-stmt__line">Never miss a customer again.</p>
+        <p class="foot-stmt__sub">Hear a live demo in English, Telugu or Hindi.</p>
       </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
+      <div class="foot-stmt__actions">
+        <a class="btn btn-primary" href="https://wa.me/918179823846?text=Hi%20Mohan%2C%20I%20want%20a%20quote%20for%20AI%20Voice%20Agents%20and%20WhatsApp%20Automation." target="_blank" rel="noopener">Get a quote</a>
+        <a class="btn btn-ghost" href="mailto:mohan@makwall.com">Email us</a>
+      </div>
+    </div>
+
+    <div class="foot-stmt__meta">
+      <div class="foot-meta-top">
+        <div>
+          <a href="/" class="logo">
+            <span class="logo-mark" aria-hidden="true">
+              <img src="assets/logo-voice.svg?v=1" alt="" width="30" height="30">
+            </span>
+            Makwall AI
+          </a>
+          <p class="foot-brand-note">AI Voice Agents &amp; WhatsApp Automation agency. MSME registered micro-enterprise.</p>
+        </div>
+        <ul class="foot-contact">
           <li><a href="mailto:mohan@makwall.com">mohan@makwall.com</a></li>
           <li><a href="tel:+918179823846">+91 81798 23846</a></li>
           <li><a href="https://wa.me/918179823846" target="_blank" rel="noopener">WhatsApp</a></li>
         </ul>
       </div>
-      <div>
-        <h4>Address</h4>
-        <address>Registered office: 2-15, Yeguva Veedhi, Bondapalle, Karatam, Vizianagaram, Andhra Pradesh 535003, India<br>Operating from: Mangalagiri, Guntur district, Andhra Pradesh</address>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <ul style="flex-direction:row;flex-wrap:wrap;gap:8px 22px">
+
+      <address class="foot-address">
+        Registered office: 2-15, Yeguva Veedhi, Bondapalle, Karatam, Vizianagaram, Andhra Pradesh 535003, India · Operating from: Mangalagiri, Guntur district, Andhra Pradesh
+      </address>
+
+      <ul class="foot-links">
         <li><a href="/">Home</a></li>
         <li><a href="privacy-policy.html">Privacy Policy</a></li>
         <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
@@ -168,7 +110,8 @@
         <li><a href="contact.html">Contact Us</a></li>
         <li>© <span id="year">2026</span> Makwall AI</li>
       </ul>
-      <p class="footer-legal">Makwall AI is the trade name of Badukunda Mohan Kumar (Proprietor). GSTIN: 37QBSPK4892K1ZB.</p>
+
+      <p class="foot-legal">Makwall AI is the trade name of Badukunda Mohan Kumar (Proprietor). GSTIN: 37QBSPK4892K1ZB.</p>
     </div>
   </div>
 </footer>
@@ -176,276 +119,140 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  (function () {
+    var btn = document.getElementById('navToggle');
+    var drawer = document.getElementById('nav-drawer');
+    if (btn && drawer) {
+      function setOpen(open) {
+        drawer.classList.toggle('is-open', open);
+        btn.setAttribute('aria-expanded', String(open));
+      }
+      btn.addEventListener('click', function () { setOpen(!drawer.classList.contains('is-open')); });
+      drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawer.classList.contains('is-open')) { setOpen(false); btn.focus(); } });
+    }
+  })();
+
   var WA = 'https://wa.me/918179823846?text=';
   function wa(msg) { return WA + encodeURIComponent(msg); }
 
   var SERVICES = {
-    agents: {
-      name: 'AI agents',
-      info: {
-        status: 'Priced per business',
-        title: 'AI agents for your business',
-        description: 'Voice agents, instant WhatsApp replies, follow-ups, lead qualifying, content and back-office work. Each agent is set up around your business, so the price depends on what it needs to do.',
-        features: ['Voice agent (Telugu and English)', 'Instant reply agent on WhatsApp', 'Follow-up agent', 'Lead finder agent', 'Content agent', 'Back-office agent', 'Setup, testing and monthly support'],
-        notes: ['We start with a free 20-minute call to understand your work.', 'You get a fixed quote before anything is built.'],
-        cta: { text: 'Get a quote on WhatsApp', href: wa('Hi Mohan, I want a quote for an AI agent for my business.') }
-      }
-    },
-    website: {
-      name: 'Websites',
-      setup: {
-        title: 'One-time setup fee',
-        text: 'Building your website has a one-time setup fee, quoted on your requirements. The plans below cover hosting, updates and support after your website goes live.'
-      },
-      plans: {
-        hosting: {
-          name: 'Hosting',
-          description: 'Reliable cloud hosting with everything you need to run your business website.',
-          pricing: {
-            monthly:   { price: 399, billed: 399,   period: 'monthly',        savings: 0  },
-            sixMonths: { price: 367, billed: 2202,  period: 'every 6 months', savings: 8  },
-            yearly:    { price: 339, billed: 4068,  period: 'every year',     savings: 15 },
-            twoYears:  { price: 319, billed: 7656,  period: 'every 2 years',  savings: 20 }
-          },
-          bestFor: 'Businesses that rarely update their website after launch.',
-          features: ['Cloud hosting', 'Custom domain', 'SSL certificate', 'Cloudflare CDN', 'Daily backups', 'Mobile responsive', 'Basic SEO', 'Google Analytics', 'Google Search Console'],
-          cta: { text: 'Get started', msg: 'Hi Mohan, I am interested in the Website Hosting plan.' }
-        },
-        managed: {
-          name: 'Managed Hosting',
-          badge: 'Recommended',
-          extraHeader: 'Everything in Hosting, plus:',
-          description: 'Hosting plus regular content updates, bug fixes and priority support.',
-          pricing: {
-            monthly:   { price: 799, billed: 799,   period: 'monthly',        savings: 0  },
-            sixMonths: { price: 735, billed: 4410,  period: 'every 6 months', savings: 8  },
-            yearly:    { price: 679, billed: 8148,  period: 'every year',     savings: 15 },
-            twoYears:  { price: 639, billed: 15336, period: 'every 2 years',  savings: 20 }
-          },
-          bestFor: 'Businesses that update content, staff, prices or images every month.',
-          extraFeatures: ['Website content updates', 'Staff profile updates', 'Media updates', 'Business information updates', 'Pricing updates', 'Minor design adjustments', 'Configuration updates', 'Bug fixes', 'Priority technical support'],
-          cta: { text: 'Choose Managed Hosting', msg: 'Hi Mohan, I am interested in the Managed Hosting plan.' }
-        },
-        careplus: {
-          name: 'Website Care+',
-          badge: 'Premium',
-          extraHeader: 'Everything in Managed Hosting, plus:',
-          description: 'Daily website management for businesses that need constant updates and priority help.',
-          pricing: { custom: { displayPrice: '₹3,500+', billingText: 'Custom monthly pricing' } },
-          bestFor: 'Businesses that need their website managed every day.',
-          extraFeatures: ['Unlimited content updates*', 'Website maintenance', 'Security monitoring', 'Performance monitoring', 'Regular improvements', 'Priority issue resolution', 'Emergency bug fixes', 'Landing page and campaign updates', 'Gallery updates', 'Monthly website review', 'Dedicated technical assistance'],
-          cta: { text: 'Talk to us', msg: 'Hi Mohan, I am interested in Website Care+.' }
-        }
-      }
-    },
-    gymcrm: {
-      name: 'Gym CRM',
-      setup: {
-        title: 'Newly launched',
-        text: 'Our Gym CRM is live with a real gym. Join as an early customer and help shape the next features.'
-      },
-      plans: {
-        standard: {
-          name: 'Gym CRM',
-          description: 'Complete gym management software with WhatsApp and SMS automation.',
-          pricing: { yearly: { price: 8000, billed: 8000, period: 'every year', savings: 0 } },
-          features: ['Member management', 'Attendance tracking', 'Membership renewals', 'Payment tracking', 'Dashboard', 'Trainer management', 'Personal training', 'Reports', 'Customer management', 'SMS automation', 'WhatsApp automation'],
-          cta: { text: 'Book a demo', msg: 'Hi Mohan, I want a demo of the Gym CRM.' }
-        },
-        plus: {
-          name: 'Gym CRM Plus',
-          badge: 'With AI',
-          extraHeader: 'Everything in Gym CRM, plus:',
-          description: 'Gym CRM with AI features and custom modules for your gym.',
-          pricing: { custom: { displayPrice: '₹8,000+', billingText: 'Price depends on the features you choose' } },
-          extraFeatures: ['AI assistant', 'AI workout and diet suggestions', 'AI chatbot for members', 'AI member insights', 'Custom reports', 'Custom integrations', 'Access control', 'Other custom features'],
-          cta: { text: 'Talk to us', msg: 'Hi Mohan, I am interested in Gym CRM Plus.' }
-        }
-      }
+    voice: {
+      name: 'AI Voice Agents',
+      status: 'Priced per business',
+      title: 'AI Voice Agents',
+      description: '24/7 inbound and outbound AI voice agents that answer calls, call back missed leads, run bulk database campaigns and book appointments in English, Telugu and Hindi.',
+      features: [
+        'Inbound call answering 24/7 (English, Telugu & Hindi)',
+        'Unlimited concurrent calls — zero busy tone',
+        'Missed-call callbacks & bulk database calling',
+        'Appointment booking & lead qualification',
+        'Smart handoff / transfer to your team when needed',
+        'Call summaries synced to CRM or Google Sheets',
+        'Setup, testing & monthly monitoring'
+      ],
+      notes: [
+        'Quoted based on your call volume, languages and integrations.',
+        'Starts with a free 20-minute live demo call before any commitment.'
+      ],
+      cta: { text: 'Get a quote on WhatsApp', href: wa('Hi Mohan, I want a quote for an AI Voice Agent for my business.') }
     },
     whatsapp: {
-      name: 'WhatsApp automation',
-      plans: {
-        basic: {
-          name: 'Basic',
-          description: 'Essential WhatsApp messages sent automatically for your business.',
-          pricing: { monthly: { price: 500, billed: 500, period: 'monthly', savings: 0 } },
-          features: ['Official WhatsApp Business API', 'Message template setup', 'Welcome messages', 'Payment reminders', 'Appointment reminders', 'Order updates', 'Customer notifications', 'Basic support'],
-          cta: { text: 'Get started', msg: 'Hi Mohan, I am interested in WhatsApp Automation Basic.' }
-        },
-        advanced: {
-          name: 'Advanced',
-          badge: 'Recommended',
-          extraHeader: 'Everything in Basic, plus:',
-          description: 'Full WhatsApp automation for businesses that want more customer engagement.',
-          pricing: { monthly: { price: 1000, billed: 1000, period: 'monthly', savings: 0 } },
-          extraFeatures: ['Broadcast messages', 'Customer segments', 'Automatic follow-ups', 'Smart auto replies', 'Lead capture', 'Order and delivery updates', 'Appointment scheduling', 'Images, PDFs and videos', 'Chat history and customer tracking', 'Priority support'],
-          cta: { text: 'Get started', msg: 'Hi Mohan, I am interested in WhatsApp Automation Advanced.' }
-        }
-      }
+      name: 'WhatsApp Automation',
+      status: 'Direct Meta API',
+      title: 'WhatsApp Automation (Direct Meta API)',
+      description: 'Built directly on Meta’s WhatsApp Cloud API — no bloated chatbot-builder lock-in. You keep full ownership of your WhatsApp number, templates and customer data.',
+      features: [
+        'Direct Meta WhatsApp Cloud API setup',
+        'No reseller lock-in — your number & data stay yours',
+        '24/7 instant replies in English, Telugu & Hindi',
+        'Automated multi-day lead follow-up sequences',
+        'Appointment, renewal, payment & service reminders',
+        'Brochures, images, PDFs & booking links',
+        'Google Sheet / CRM integration & ongoing support'
+      ],
+      notes: [
+        'Core WhatsApp AI runs on the direct Meta Cloud API; optional transactional/SMS alerts supported when needed.',
+        'Clear fixed setup & support quote based on your workflows.'
+      ],
+      cta: { text: 'Get a quote on WhatsApp', href: wa('Hi Mohan, I want a quote for Direct Meta API WhatsApp Automation.') }
     },
-    email: {
-      name: 'Email automation',
-      info: {
-        status: 'One-time setup',
-        title: 'Email automation',
-        description: 'Automatic emails connected to your CRM, forms and customer actions. Works with Makwall AI CRMs and most other CRMs.',
-        price: { displayPrice: '₹3,000', label: 'One-time setup fee' },
-        features: ['Email automation setup', 'SMTP setup', 'Domain authentication (SPF, DKIM, DMARC)', 'Welcome and transactional emails', 'Order confirmation emails', 'Payment and appointment reminders', 'Follow-up emails', 'Form submission emails', 'CRM integration', 'Testing and launch'],
-        notes: [
-          'Up to 300 emails a day are free, depending on your email provider.',
-          'Makwall AI does not charge monthly for sending. If you need more volume, your email provider charges you directly.'
-        ],
-        learnMore: { text: 'See Brevo email pricing', href: 'https://www.brevo.com/pricing/' },
-        cta: { text: 'Get started', href: wa('Hi Mohan, I am interested in Email Automation setup.') }
-      }
-    },
-    custom: {
-      name: 'Custom solutions',
-      info: {
-        status: 'Custom pricing',
-        title: 'Apps, SaaS and custom systems',
-        description: 'Every business works differently. If you need a custom app, a SaaS product or an internal system, pricing depends on your requirements, integrations and size of the project.',
-        features: ['Custom web and mobile apps', 'SaaS products', 'CRMs and dashboards', 'Internal tools with staff logins', 'Integrations with the tools you use'],
-        notes: ['Tell us the problem first. We will suggest the simplest thing that solves it.'],
-        cta: { text: 'Discuss your project', href: wa('Hi Mohan, I want to discuss a custom project.') }
-      }
+    bundle: {
+      name: 'Voice + WhatsApp',
+      status: 'Most popular',
+      title: 'Voice + Direct Meta WhatsApp',
+      description: 'Both systems working as one — every phone call answered, followed immediately by WhatsApp confirmations, brochures and reminders straight through Meta’s Cloud API.',
+      features: [
+        'Everything in AI Voice Agents',
+        'Everything in Direct Meta WhatsApp API Automation',
+        'Post-call WhatsApp confirmations & location links',
+        'Missed-call callback + WhatsApp follow-up flow',
+        'Bulk voice + WhatsApp reactivation campaigns',
+        'Payment, renewal & service alert messages',
+        'Unified lead tracking in your CRM or Google Sheet',
+        'Priority support & continuous optimization'
+      ],
+      notes: [
+        'Built for businesses that want zero missed leads across calls and WhatsApp.',
+        'Book a free demo to hear it live and get a tailored quote.'
+      ],
+      cta: { text: 'Book a free demo', href: wa('Hi Mohan, I want a quote for the AI Voice + Direct Meta WhatsApp system.') }
     }
   };
 
-  var CYCLES = [
-    { key: 'monthly', label: 'Monthly', suffix: '/month' },
-    { key: 'sixMonths', label: '6 months', suffix: '/month' },
-    { key: 'yearly', label: 'Yearly', suffix: '/month' },
-    { key: 'twoYears', label: '2 years', suffix: '/month' }
-  ];
-  var ORDER = ['agents', 'website', 'gymcrm', 'whatsapp', 'email', 'custom'];
-  var current = 'agents';
-  var billing = 'yearly';
+  var ORDER = ['voice', 'whatsapp', 'bundle'];
+  var current = 'voice';
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
 
-  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
-
-  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function inr(n) { return '₹' + Number(n).toLocaleString('en-IN'); }
-
-  function multiCycle(svc) {
-    if (!svc.plans) return false;
-    return Object.keys(svc.plans).some(function (k) { return Object.keys(svc.plans[k].pricing).length > 1; });
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
   }
 
   function renderTabs() {
     document.getElementById('tabs').innerHTML = ORDER.map(function (k) {
-      return '<button class="tab" role="tab" id="tab-' + k + '" aria-selected="' + (k === current) + '" data-svc="' + k + '">' + esc(SERVICES[k].name) + '</button>';
+      return '<button type="button" class="tab" role="tab" id="tab-' + k + '" aria-selected="' + (k === current) + '" data-svc="' + k + '">' + esc(SERVICES[k].name) + '</button>';
     }).join('');
   }
 
-  function renderBilling() {
-    var svc = SERVICES[current];
-    var el = document.getElementById('billingWrap');
-    if (!multiCycle(svc)) { el.innerHTML = ''; return; }
-    el.innerHTML = '<div class="billing" role="group" aria-label="Billing period">' + CYCLES.map(function (c) {
-      return '<button type="button" data-bill="' + c.key + '" aria-pressed="' + (c.key === billing) + '">' + esc(c.label) + '</button>';
-    }).join('') + '</div>';
-  }
-
-  function priceParts(plan) {
-    var keys = Object.keys(plan.pricing);
-    var key = keys.indexOf(billing) > -1 ? billing : keys[0];
-    var p = plan.pricing[key];
-    if (key === 'custom') return { value: p.displayPrice, suffix: '', billed: p.billingText, save: 0 };
-    var suffix = key === 'yearly' && keys.length === 1 ? '/year' : '/month';
-    var value = key === 'yearly' && keys.length === 1 ? inr(p.billed) : inr(p.price);
-    var billed = (key === 'monthly' || keys.length === 1) ? 'Billed ' + p.period : 'Billed as ' + inr(p.billed) + ' ' + p.period;
-    return { value: value, suffix: suffix, billed: billed, save: p.savings };
-  }
-
-  function planCard(key, plan) {
-    var featured = plan.badge === 'Recommended' || plan.badge === 'With AI';
-    var pp = priceParts(plan);
-    var list = plan.extraFeatures
-      ? '<li class="head">' + CHECK + '<span>' + esc(plan.extraHeader) + '</span></li>' + plan.extraFeatures.map(function (f) { return '<li>' + CHECK + '<span>' + esc(f) + '</span></li>'; }).join('')
-      : plan.features.map(function (f) { return '<li>' + CHECK + '<span>' + esc(f) + '</span></li>'; }).join('');
-    return '<article class="plan' + (featured ? ' featured' : '') + '" data-plan="' + key + '">'
-      + '<div class="plan-top"><h3>' + esc(plan.name) + '</h3>' + (plan.badge ? '<span class="badge">' + esc(plan.badge) + '</span>' : '') + '</div>'
-      + '<p class="plan-desc">' + esc(plan.description) + '</p>'
-      + '<div class="price swap"><span class="price-value">' + esc(pp.value) + '</span><span class="suffix">' + esc(pp.suffix) + '</span>'
-      + (pp.save ? '<span class="save">Save ' + pp.save + '%</span>' : '') + '</div>'
-      + '<p class="billed swap">' + esc(pp.billed) + '</p>'
-      + (plan.bestFor ? '<div class="best"><b>Best for</b>' + esc(plan.bestFor) + '</div>' : '')
-      + '<ul class="feats">' + list + '</ul>'
-      + '<a class="btn btn-primary" href="' + wa(plan.cta.msg) + '" target="_blank" rel="noopener">' + esc(plan.cta.text) + '</a>'
-      + '</article>';
-  }
-
-  function infoCard(svc) {
-    var i = svc.info;
-    return '<div class="info"><div>'
-      + '<span class="info-status">' + esc(i.status) + '</span>'
-      + '<h3>' + esc(i.title) + '</h3>'
-      + '<p class="desc">' + esc(i.description) + '</p>'
-      + (i.price ? '<div class="price"><span class="price-value">' + esc(i.price.displayPrice) + '</span></div><p class="label">' + esc(i.price.label) + '</p>' : '')
-      + (i.notes ? '<div class="notes">' + i.notes.map(function (n) { return '<span>' + esc(n) + '</span>'; }).join('') + '</div>' : '')
-      + '<div class="actions"><a class="btn btn-primary" href="' + i.cta.href + '" target="_blank" rel="noopener">' + esc(i.cta.text) + '</a>'
-      + (i.learnMore ? '<a class="text-link" href="' + esc(i.learnMore.href) + '" target="_blank" rel="noopener noreferrer">' + esc(i.learnMore.text) + '</a>' : '')
-      + '</div></div>'
-      + '<ul class="feats">' + i.features.map(function (f) { return '<li>' + CHECK + '<span>' + esc(f) + '</span></li>'; }).join('') + '</ul>'
-      + '</div>';
-  }
-
   function renderPanel() {
-    var svc = SERVICES[current];
+    var s = SERVICES[current];
     var panel = document.getElementById('panel');
     panel.setAttribute('aria-labelledby', 'tab-' + current);
-    if (svc.info) { panel.innerHTML = infoCard(svc); return; }
-    var keys = Object.keys(svc.plans);
-    panel.innerHTML = (svc.setup ? '<div class="notice"><h3>' + esc(svc.setup.title) + '</h3><p>' + esc(svc.setup.text) + '</p></div>' : '')
-      + '<div class="plans" style="--cols:' + keys.length + '">' + keys.map(function (k) { return planCard(k, svc.plans[k]); }).join('') + '</div>';
-  }
-
-  function updatePrices() {
-    var svc = SERVICES[current];
-    if (!svc.plans) return;
-    Object.keys(svc.plans).forEach(function (k) {
-      var card = document.querySelector('[data-plan="' + k + '"]');
-      if (!card) return;
-      var pp = priceParts(svc.plans[k]);
-      var priceEl = card.querySelector('.price'), billedEl = card.querySelector('.billed');
-      priceEl.classList.add('out'); billedEl.classList.add('out');
-      setTimeout(function () {
-        priceEl.innerHTML = '<span class="price-value">' + esc(pp.value) + '</span><span class="suffix">' + esc(pp.suffix) + '</span>' + (pp.save ? '<span class="save">Save ' + pp.save + '%</span>' : '');
-        billedEl.textContent = pp.billed;
-        priceEl.classList.remove('out'); billedEl.classList.remove('out');
-      }, 180);
-    });
+    panel.innerHTML = '<div class="quote-card">'
+      + '<div>'
+      + '<span class="quote-status">' + esc(s.status) + '</span>'
+      + '<h2>' + esc(s.title) + '</h2>'
+      + '<p class="quote-desc">' + esc(s.description) + '</p>'
+      + '<div class="quote-notes">' + s.notes.map(function (n) { return '<span>' + esc(n) + '</span>'; }).join('') + '</div>'
+      + '<div class="quote-actions"><a class="btn btn-primary" href="' + s.cta.href + '" target="_blank" rel="noopener">' + esc(s.cta.text) + '</a></div>'
+      + '</div>'
+      + '<ul class="feat-list">' + s.features.map(function (f) { return '<li>' + CHECK + '<span>' + esc(f) + '</span></li>'; }).join('') + '</ul>'
+      + '</div>';
   }
 
   function selectService(k) {
     current = k;
-    renderTabs(); renderBilling(); renderPanel();
+    renderTabs();
+    renderPanel();
     try { history.replaceState(null, '', '#' + k); } catch (e) {}
   }
 
   document.addEventListener('click', function (e) {
     var t = e.target.closest('[data-svc]');
-    if (t) { selectService(t.dataset.svc); return; }
-    var b = e.target.closest('[data-bill]');
-    if (b) {
-      billing = b.dataset.bill;
-      document.querySelectorAll('[data-bill]').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.bill === billing); });
-      updatePrices();
-    }
+    if (t) selectService(t.dataset.svc);
   });
 
   document.getElementById('tabs').addEventListener('keydown', function (e) {
     if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-    var i = ORDER.indexOf(current) + (e.key === 'ArrowRight' ? 1 : -1);
-    i = (i + ORDER.length) % ORDER.length;
+    var i = (ORDER.indexOf(current) + (e.key === 'ArrowRight' ? 1 : -1) + ORDER.length) % ORDER.length;
     selectService(ORDER[i]);
-    document.getElementById('tab-' + ORDER[i]).focus();
+    document.getElementById('tab-' + ORDER[i]).focus({ preventScroll: true });
   });
 
   var start = (location.hash || '').slice(1);
-  selectService(SERVICES[start] ? start : 'agents');
+  selectService(SERVICES[start] ? start : 'voice');
 </script>
 </body>
 </html>
