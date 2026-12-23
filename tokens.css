@@ -71,12 +71,12 @@
   --space-md:           1.5rem;
   --space-lg:           2rem;
   --space-xl:           3rem;
-  --space-2xl:          4.5rem;
-  --space-3xl:          6.5rem;
+  --space-2xl:          5.5rem;
+  --space-3xl:          8.5rem;
 
   /* Layout & rules */
-  --wrap:               72rem;
-  --page-gutter:        clamp(1rem, 4vw, 2.5rem);
+  --wrap:               80rem;
+  --page-gutter:        clamp(1.25rem, 5vw, 3.5rem);
   --rule-hair:          1px;
 
   /* Radii */
